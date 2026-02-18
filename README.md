@@ -12,9 +12,9 @@ The main objective of this fine-tuning process is to create a model that can:
 
 ## 🧠 Model Information
 
-- **Base Model**: `Qwen/Qwen3-8B-Base` (e.g., Qwen/Qwen2.5-Math-7B-Instruct)
+- **Base Model**: `Qwen/Qwen3-8B-Base`
 - **Fine-tuned Model**: You can find the fine-tuned model on Hugging Face here:
-  - 🔗 **https://huggingface.co/Qwen/Qwen3-8B-Base**
+  - 🔗 **https://huggingface.co/framadhita/qwen3-8B-math-CoT_LoRA**
 
 ## 📚 Dataset
 
